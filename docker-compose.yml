@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  audio-to-text:
+    build: .
+    image: audio-to-text:latest
+    volumes:
+      # Mount current directory to /audio in container
+      - ${PWD}:/audio
+      # Optional: Mount a specific directory for audio files
+      # - /path/to/your/audio/files:/audio
+      # Optional: Separate output directory
+      # - /path/to/output:/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    # Remove the container after it finishes
+    rm: true

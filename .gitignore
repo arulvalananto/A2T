@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Audio files (optional - you might want to track some test files)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Text output files
+*.txt
+*.srt
+*.vtt
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Whisper model cache (these will be downloaded automatically)
+~/.cache/whisper/
